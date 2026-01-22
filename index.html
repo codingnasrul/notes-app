@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Notes App</title>
+    
+    <!-- Import Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="icon" href="./src/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="./src/styles/style.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <app-bar></app-bar>
+
+    <div class="container">
+        <div class="main-layout">
+            <!-- Sidebar untuk Input Form -->
+            <aside class="sidebar">
+                <note-input></note-input>
+            </aside>
+
+            <!-- Konten Utama untuk Daftar Catatan -->
+            <main class="content">
+                <h2 class="section-title">Daftar Catatan</h2>
+                <!-- Custom Element untuk List -->
+                <note-list id="mainNoteList"></note-list>
+            </main>
+        </div>
+    </div>
+
+    <script type="module" src="./src/scripts/main.js"></script>
+</body>
+</html>
